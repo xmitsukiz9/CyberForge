@@ -1,0 +1,32 @@
+
+# Core Networking & Packet Manipulation
+scapy>=2.5.0,<3.0.0
+
+# HTTP Requests & API Calls
+requests>=2.31.0,<3.0.0
+
+pystyle>=0.1,<0.2
+tqdm>=4.66.1,<5.0.0
+
+# Python Standard Libraries (Built-in)
+# ------------------------------------
+# import marshal
+# import sys
+# import os
+# import time
+# import datetime
+# import socket
+# import re
+# import subprocess
+# import fcntl
+# import struct
+# from shutil import which
+
+# Linux System Dependencies
+# -------------------------
+# sudo apt install:
+#   tor
+#   proxychains
+#   figlet
+#   lolcat
+#   python3-pip
